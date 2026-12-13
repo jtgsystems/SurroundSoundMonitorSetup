@@ -1,5 +1,10 @@
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 setup(
     name="surround-sound-monitor-setup",
     version="1.0.0",
